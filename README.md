@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2EA3F2&height=190&section=header&text=Mahijeet%20Reddy%20Gaddam&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%7C%20Distributed%20Systems%20%7C%20Event-Driven%20Backend%20Platforms&descAlignY=55&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2EA3F2&height=190&section=header&text=Mahijeet%20Reddy%20Gaddam&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20at%20NetApp%20%7C%20Cloud%20Storage%20%26%20Distributed%20Systems&descAlignY=55&descSize=16" width="100%" alt="Mahijeet Reddy Gaddam — Software Engineer | Cloud Storage & Distributed Systems" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2EA3F2&center=true&vCenter=true&width=650&lines=Distributed+Systems+%7C+Event-Driven+Architecture;SNS+%2F+SQS+%2F+Step+Functions+%2F+Lambda+%2F+ECS;Idempotent+Consumers+%2C+DLQs+%2C+Tuned+Retries;PostgreSQL+%2B+Celery+at+Scale" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2EA3F2&center=true&vCenter=true&width=650&lines=Cloud+Storage+%7C+Distributed+Systems;Go+%7C+Python+%7C+Kubernetes+%7C+Azure;Cloud+Infrastructure+%7C+Reliability;AI+Infrastructure+%7C+LLM+Orchestration" alt="Cloud storage, distributed systems, Go, Python, Kubernetes, and Azure" />
 </p>
 
 <p align="center">
@@ -16,13 +16,14 @@
 
 ### 🧭 About Me
 
-I'm a Software engineer focused on **distributed, event-driven systems** — the kind that move messages reliably at scale. At **The Legal Leads**, I built Cloud AI Workflows, Distributed Systems and event driven backend platforms, using languages, frameworks and techstack like Python, AWS, Apex (Java-based),Gemini and Grok LLMs, RDS PostgreSQL, Aurora, and NoSQL Databases like MongoDB and DynamoDB. Worked with React, TypeScript and Next.JS based Applications and interfaces to enhance UI/UX.
+I'm a **Software Engineer**, contributing to the distributed systems that power **enterprise cloud storage**. My work focuses on cloud infrastructure, Kubernetes, deployment strategies, and reliable distributed services, primarily using **Go and Python**.
 
-Previously, I helped migrate a monolithic financial-services platform (32K+ accounts) into containerized, service-oriented components with Python, C++, React, TypeScript, on Docker and Kubernetes with Jenkins CI/CD pipeline.
-Enhanced Security with JWTs, OAuth 2.0, RBAC controls.
+I'm interested in how large-scale systems communicate, recover from failures, and evolve without disrupting the workloads that depend on them. My background spans cloud storage, AI infrastructure, event-driven backend services, and enterprise application modernization.
 
-- 🔭 Currently building **[Wanderful](https://github.com/mahijeetreddy/Wanderful)** — a fault-tolerant LLM orchestration layer across 5+ providers
-- 🎓 M.S. Computer Science, Cal State Fullerton — where I also taught distributed-systems architecture labs
+- 🔭 Current focus: **cloud storage, distributed systems, and infrastructure reliability**
+- 🛠️ Featured project: **[Wanderful](https://github.com/mahijeetreddy/Wanderful)** — a fault-tolerant LLM orchestration layer across 5+ providers
+- 🎓 M.S. Computer Science, **California State University, Fullerton** — where I taught software engineering and mentored students in system design
+- 🏸 Outside of engineering: badminton, exploring new places, and landscape photography
 - 📫 Reach me at **mahijeetreddygaddam@gmail.com**
 
 **🏅 Certifications**
@@ -37,6 +38,7 @@ Enhanced Security with JWTs, OAuth 2.0, RBAC controls.
 <table>
 <tr><td><b>Languages</b></td><td>
 
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -79,10 +81,10 @@ Enhanced Security with JWTs, OAuth 2.0, RBAC controls.
 </td></tr>
 <tr><td><b>Cloud & DevOps</b></td><td>
 
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
@@ -120,6 +122,8 @@ Enhanced Security with JWTs, OAuth 2.0, RBAC controls.
 
 ![Software Architecture](https://img.shields.io/badge/Software_Architecture-333333?style=flat-square)
 ![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-333333?style=flat-square)
+![Cloud Storage](https://img.shields.io/badge/Cloud_Storage-333333?style=flat-square)
+![Reliability](https://img.shields.io/badge/Reliability-333333?style=flat-square)
 ![Microservices](https://img.shields.io/badge/Microservices-333333?style=flat-square)
 ![Event--Driven Architecture](https://img.shields.io/badge/Event--Driven_Architecture-333333?style=flat-square)
 ![AI--Based Workflows](https://img.shields.io/badge/AI--Based_Workflows-333333?style=flat-square)
