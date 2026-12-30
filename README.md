@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2EA3F2&height=190&section=header&text=Mahijeet%20Reddy%20Gaddam&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20at%20NetApp%20%7C%20Cloud%20Storage%20%26%20Distributed%20Systems&descAlignY=55&descSize=16" width="100%" alt="Mahijeet Reddy Gaddam — Software Engineer | Cloud Storage & Distributed Systems" />
-</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2EA3F2&center=true&vCenter=true&width=650&lines=Cloud+Storage+%7C+Distributed+Systems;Go+%7C+Python+%7C+Kubernetes+%7C+Azure;Cloud+Infrastructure+%7C+Reliability;AI+Infrastructure+%7C+LLM+Orchestration" alt="Cloud storage, distributed systems, Go, Python, Kubernetes, and Azure" />
